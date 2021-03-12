@@ -19,6 +19,7 @@ We will be running multiple ML models (Logistic Regression, KNN, Elastic Net, SV
 Milestones (2 pts)
 * Work through Scikit tutorial (Only group members who have not taken machine learning "Link to tutorial":https://scikit-learn.org/stable/ ) 
 * Get data- determine best way of building the model with data at hand 
+* Separate data into folds for training, testing, and validation 
 * Clean data 
 * Build Algo 
 * Train Algo 
