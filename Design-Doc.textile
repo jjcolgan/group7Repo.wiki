@@ -2,7 +2,7 @@
 Overview (1 pt)
 
 Context (1 pt)
-Infections are often not dependent on a single bacterial taxa, but a community of bacteria. Infections caused by a community of bacteria are known as polymicrobial infections and are traditionally dealt with via the administration of broad spectrum antibiotics. This course of treatment is not only effective in eradicating the infection, but the whole microbial community of the patient. This is less than ideal as many bacteria are symbiotes within the body. Symbiotic bacteria perform a variety of tasks integral to the health of the patient, some assist in digestion, while others still have been implicated in fighting infections themselves. These bacteria should not be caught in the onslaught of treatment, as removing them from the patient is detrimental to their health.  Our goal is to develop an algorithm, which can take patient abundance data???? and accurately correlate symptom status with bacterial taxa, such that a more direct treatment may be used to fight the infection. 
+Infections are often not dependent on a single bacterial taxa, but a community of bacteria. Infections caused by a community of bacteria are known as polymicrobial infections and are traditionally dealt with via the administration of broad spectrum antibiotics. This course of treatment is not only effective in eradicating the infection, but the whole microbial community of the patient. This is less than ideal as many bacteria are symbiotes within the body. Symbiotic bacteria perform a variety of tasks integral to the health of the patient, some assist in digestion, while others still have been implicated in fighting infections themselves. These bacteria should not be caught in the onslaught of treatment, as removing them from the patient is detrimental to their health.  Our goal is to develop an algorithm, which can take patient abundance data and accurately correlate symptom status with bacterial taxa, such that a more direct treatment may be used to fight the infection. 
 
 Goals & Non-Goals (1 pt)
 Goals
@@ -15,7 +15,11 @@ Non Goals
 
 Proposed Solution (2 pts)
 We will be running multiple ML models (Logistic Regression, KNN, Elastic Net, SVR, Random Forest) in order to identify which combinations of microbial abundances and combinations lead to a particular symptom. The data will be split up into training, testing, and validation data using cross-fold validation, and we will identify the optimal parameters using a grid search algorithm. All of these analyses will be done using the python libraries scikit-learn and pandas.
+
+!https://lucid.app/lucidspark/e81a1711-da2c-441f-bcb1-f7ac5bc7845e/view#!
+
 Milestones (2 pts)
+* Work through Scikit tutorial (Only group members who have not taken machine learning) 
 * Get data- determine best way of building the model with data at hand 
 * Clean data 
 * Build Algo 
