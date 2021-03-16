@@ -13,7 +13,7 @@ Non Goals
 Proposed Solution (2 pts)
 We will be running multiple ML models (Logistic Regression, KNN, Elastic Net, SVR, Random Forest) in order to identify which combinations of microbial abundances and combinations lead to a particular symptom. The data will be split up into training, testing, and validation data using cross-fold validation, and we will identify the optimal parameters using a grid search algorithm. All of these analyses will be done using the python libraries scikit-learn and pandas.
 
-!<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embeddedchart/b2b1b539-5526-403c-9416-23fc7618167b" id="y4TkFYRhl1AQ"></iframe></div>!
+!https://lucid.app/lucidchart/b2b1b539-5526-403c-9416-23fc7618167b/view?page=0_0#!
 
 Milestones (2 pts)
 Week 1
