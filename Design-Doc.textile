@@ -13,6 +13,7 @@ Goals
 * Our main goal is to figure out what groups of organisms correspond to a symptom.
 * Implement the scikit library to accomplish this 
 * Implement logistic regression, KNN, Elastic Net, SVR and Random Forest machine learning models 
+* User should be able to input abundance data and output predicted symptom status from model 
 Non Goals 
 * Attempting to find/ use other models than ones specified, it is not our job to build a better model then requested at the current moment. 
 
