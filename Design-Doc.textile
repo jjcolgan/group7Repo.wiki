@@ -1,5 +1,9 @@
 
 Overview (1 pt)
+Our input data consists of an abundance data, in which the rows are colony forming units (CFUs) and the columns are patient IDs, which correlate to disease state. There are total of 124 types of bacteria, 200 patients and 4 disease states. Patients are given an ID in which a character(s) denotates disease/symptom status. C corresponds to healthy controls, E urinary tract infection, OAB overactive bladder symptoms , UUI urge urinary incontinence, and SUI stress urinary incontinence. The total number of CFUs per patient is also recorded. 
+
+Our goal is to take this data, and run it through a machine learning algorithm such that the model can predict symptom status from abundance data. First, we must clean the data, write the model, then divide the various disease groups into training, testing and validation folds. The proposed machine learning models (ML) we are plan to implement are: Logistic Regression, KNN, Elastic Net, SVR, Random Forest. This will be accomplished via the use to the python scikit library. One team member will be assigned one of these models while the other two will complete the remaining 2 models. The team member working with the single model will take on more responsibility in regards to presentations and documentation of the code. 
+
 
 Context (1 pt)
 Infections are often not dependent on a single bacterial taxa, but a community of bacteria. Infections caused by a community of bacteria are known as polymicrobial infections and are traditionally dealt with via the administration of broad spectrum antibiotics. This course of treatment is not only effective in eradicating the infection, but the whole microbial community of the patient. This is less than ideal as many bacteria are symbiotes within the body. Symbiotic bacteria perform a variety of tasks integral to the health of the patient, some assist in digestion, while others still have been implicated in fighting infections themselves. These bacteria should not be caught in the onslaught of treatment, as removing them from the patient is detrimental to their health.  Our goal is to develop an algorithm, which can take patient abundance data and accurately correlate symptom status with bacterial taxa, such that a more direct treatment may be used to fight the infection. 
@@ -19,9 +23,9 @@ We will be running multiple ML models (Logistic Regression, KNN, Elastic Net, SV
 Milestones (2 pts)
 * Work through Scikit tutorial (Only group members who have not taken machine learning "Link to tutorial":https://scikit-learn.org/stable/ ) 
 * Get data- determine best way of building the model with data at hand 
-* Separate data into folds for training, testing, and validation 
+* Separate data into folds for training, testing, and validation ( devise some way of splitting the various symptom status somewhat equally among folds) 
 * Clean data 
-* Build Algo 
+* Build Algo(pick ya favorite model(S) 
 * Train Algo 
 * Test Algo 
 * Validate Algo 
