@@ -21,16 +21,21 @@ Milestones (2 pts)
 Week 1
 * Work through Scikit tutorial (Only group members who have not taken machine learning Link to tutorial )
 * Get data- determine best way of building the model with data at hand
+
 Week 2 
 * Grid search - Karolina and Sareh 
 * Separate data into folds for training, testing, and validation ( devise some way of splitting the various symptom status somewhat equally among folds)
 * Clean data( gotta do- some patients do not have CFUs, will be useless) - JJ 
+
 Week 3-4
 * Build Algo(pick ya favorite model(s))
 * KNN( JJ), Elastic Net (TBD), SVR (Sareh)  and Random Forest machine (Karolina) learning models
+
 Week 5
 * Train Algo
+
 Week 6 
 * Test Algo
+
 Week 7
 * Validate Algo
