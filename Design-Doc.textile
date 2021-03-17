@@ -33,7 +33,7 @@ Week 2
 * Grid search - Karolina and Sareh 
 * Write a parser to separate the data between symptom status ( should be easy) 
 * Separate data into folds for training, testing, and validation ( devise some way of splitting the various symptom status somewhat equally among folds)
-* Clean data( gotta do- some patients do not have CFUs, will be useless) - JJ 
+* Clean data( gotta do- some patients do not have CFUs, will be useless) - JJ Done
 * Read paper from Putonti - All 
 
 Week 3-4
